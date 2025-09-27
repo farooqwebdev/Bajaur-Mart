@@ -1,0 +1,118 @@
+.hamBurger {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 28px;
+  height: 28px;
+  border: none;
+  padding: 4px;
+  border-radius: 6px;
+  background: #ffffff;
+  transition: all 0.3s ease;
+}
+
+.hamBurger i {
+  font-size: 20px;
+  color: #6a0dad;
+}
+
+.hamBurger:hover {
+  background: #f97316;
+}
+
+.hamBurger:hover i {
+  color: #ffffff;
+}
+
+.mobileLinks {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  padding: 8px;
+  gap: 1rem;
+  font-size: 1.2rem;
+}
+
+.mobileLinks li a {
+  text-decoration: none;
+  color: #ffffff;
+  transition: all 0.3s ease;
+}
+.mobileLinks li a:hover {
+  color: #f97316;
+}
+
+.mobileHamburgerMenu {
+  position: fixed;
+  top: 0;
+  right: 0;
+  /* below header */
+  width: 250px;
+  height: 100%;
+  background: #6a0dad;
+  border: none;
+  overflow: hidden;
+  overflow-y: auto;
+  padding: 80px 23px 30px 23px;
+  box-shadow: -4px 0 12px rgba(0, 0, 0, 0.15);
+  transform: translateX(100%);
+  z-index: 999;
+  transition: transform 0.4s ease, box-shadow 0.3s ease;
+}
+
+.mobileLinks li a:hover {
+  color: #f97316;
+}
+
+.mobileHamburgerMenu.open {
+  transform: translateX(0);
+}
+
+.navLinks {
+  display: none;
+}
+
+.closeBtn {
+  position: absolute;
+  top: 30px;
+  right: 20px;
+  color: #ffffff;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.closeBtn i {
+  font-size: 30px;
+}
+
+.closeBtn:hover i {
+  color: #f97316;
+}
+
+@media (min-width: 1000px) {
+  .hamBurger {
+    display: none;
+  }
+
+  .mobileHamburgerMenu {
+    display: none;
+  }
+  .navLinks {
+    display: flex;
+    gap: 1.5rem;
+    list-style: none;
+  }
+  .hero-content {
+    text-align: left;
+    justify-content: flex-start;
+    align-items: flex-start;
+  }
+  .hero-content-flex {
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+}

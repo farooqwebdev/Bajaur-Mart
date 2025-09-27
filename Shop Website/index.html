@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bajaur Mart</title>
+
+    <!-- ================================
+         CSS Stylesheets
+    ================================= -->
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="querry.css" />
+    <link rel="stylesheet" href="hamburger.css" />
+    <link rel="stylesheet" href="utility.css" />
+
+    <!-- ================================
+         Font Awesome (CDN for Icons)
+    ================================= -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+
+  <body id="home">
+    <!-- ================================
+         HEADER & NAVIGATION
+    ================================= -->
+    <header>
+      <div class="container">
+        <nav id="navigation">
+          <!-- Logo / Brand -->
+          <div class="logo">
+            <i class="fa-solid fa-cart-shopping"></i> Bajaur Mart
+          </div>
+
+          <!-- Desktop Navigation -->
+          <ul class="navLinks">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#categories">Categories</a></li>
+            <li><a href="#shop">Shop</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+          </ul>
+
+          <!--<<<< Hamburger (Mobile Menu) >>>>-->
+          <div class="hamBurger" id="hamBurger">
+            <i class="fa-solid fa-bars"></i>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <!-- ================================
+         MOBILE MENU (for small screens)
+    ================================= -->
+    <div class="mobileHamburgerMenu" id="mobileHamburgerMenu">
+      <button class="closeBtn" id="closeBtn">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <ul class="mobileLinks">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#categories">Categories</a></li>
+        <li><a href="#shop">Shop</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <!-- ================================
+         MAIN CONTENT
+    ================================= -->
+    <main>
+      <!-- <<<< ⭐ Hero Section >>>> -->
+      <section class="hero" id="hero">
+        <div class="container">
+          <div class="hero-content-flex">
+            <!-- <<<< Left Content >>>>-->
+            <div class="hero-content">
+              <h1>Welcome To Bajaur Mart</h1>
+              <p>
+                Discover a world of style, quality, and everyday essentials —
+                all in one place. At Bajaur Mart, we make shopping simple,
+                modern, and made for you.
+              </p>
+              <div class="hero-buttons">
+                <a href="#shop" class="btn-primary">Shop Now</a>
+                <a href="#about" class="btn-secondary">Learn More</a>
+              </div>
+            </div>
+
+            <!-- <<<< Right Image >>>> -->
+            <div class="hero-image">
+              <img src="assets/hero.png" alt="Featured Product" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- <<<< ⭐ About Us Section >>>> -->
+      <section id="about">
+        <div class="container">
+          <h2>About Us</h2>
+          <p class="about-para">
+            Welcome to <strong>Bajaur Mart</strong>, your one-stop destination
+            for high-quality products at unbeatable prices. We believe shopping
+            should be simple, enjoyable, and affordable for everyone.
+          </p>
+
+          <!-- <<<< About Info Cards >>>> -->
+          <div class="cards">
+            <!-- <<<< Mission >>>> -->
+            <div class="card">
+              <i class="fas fa-bullseye"></i>
+              <h3>Our Mission</h3>
+              <p>
+                To bring you handpicked products with the perfect mix of
+                quality, affordability, and fast delivery.
+              </p>
+            </div>
+
+            <!-- <<<< Story >>>> -->
+            <div class="card">
+              <i class="fas fa-book-open"></i>
+              <h3>Our Story</h3>
+              <p>
+                Started in 2022, we wanted to make online shopping easier and
+                more trustworthy. Today, we proudly serve thousands of happy
+                customers.
+              </p>
+            </div>
+
+            <!-- <<<< Why Choose Us >>>> -->
+            <div class="card">
+              <i class="fas fa-star"></i>
+              <h3>Why Choose Us?</h3>
+              <ul>
+                <li>1000+ Happy Customers</li>
+                <li>Secure & Easy Payments</li>
+                <li>24/7 Customer Support</li>
+              </ul>
+            </div>
+
+            <!-- <<<< Values >>>> -->
+            <div class="card">
+              <i class="fas fa-heart"></i>
+              <h3>Our Values</h3>
+              <p>
+                We stand for honesty, quality, and putting our customers first.
+                Every product is chosen with care and every order is delivered
+                with love.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- <<<< ⭐ Categories Section >>>> -->
+      <section id="categories">
+        <div class="container">
+          <h2 class="section-title">Shop by Category</h2>
+          <div class="category-grid">
+            <div class="category-card">
+              <i class="fas fa-tshirt"></i>
+              <h3>Clothing</h3>
+            </div>
+            <div class="category-card">
+              <i class="fas fa-shoe-prints"></i>
+              <h3>Footwear</h3>
+            </div>
+            <div class="category-card">
+              <i class="fas fa-gem"></i>
+              <h3>Accessories</h3>
+            </div>
+            <div class="category-card">
+              <i class="fas fa-laptop"></i>
+              <h3>Electronics</h3>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- <<<< ⭐ Shop Section >>>> -->
+      <section id="shop" class="shop-section">
+        <div class="container">
+          <h2 class="section-title">Our Products</h2>
+
+          <!-- <<<< Product Grid >>>> -->
+          <div class="product-grid">
+            <!-- Product 1 -->
+            <div class="product-card">
+              <img src="assets/shop-1.png" alt="Stylish Jacket" />
+              <h3>Stylish Jacket</h3>
+              <p class="desc">Comfortable winter jacket with premium fabric.</p>
+              <p class="price">$49.99</p>
+              <a href="#" class="btn-buy">Buy Now</a>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card">
+              <img src="assets/shop-2.png" alt="Casual Sneakers" />
+              <h3>Casual Sneakers</h3>
+              <p class="desc">Lightweight sneakers for daily wear.</p>
+              <p class="price">$39.99</p>
+              <a href="#" class="btn-buy">Buy Now</a>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card">
+              <img src="assets/shop-3.webp" alt="Smart Watch" />
+              <h3>Smart Watch</h3>
+              <p class="desc">Track your fitness and style together.</p>
+              <p class="price">$99.99</p>
+              <a href="#" class="btn-buy">Buy Now</a>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card">
+              <img src="assets/shop-4.png" alt="Leather Backpack" />
+              <h3>Leather Backpack</h3>
+              <p class="desc">Durable, stylish backpack for work or travel.</p>
+              <p class="price">$59.99</p>
+              <a href="#" class="btn-buy">Buy Now</a>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="product-card">
+              <img src="assets/shop-5.png" alt="Wireless Headphones" />
+              <h3>Wireless Headphones</h3>
+              <p class="desc">Crystal-clear sound with noise cancellation.</p>
+              <p class="price">$79.99</p>
+              <a href="#" class="btn-buy">Buy Now</a>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="product-card">
+              <img src="assets/shop-6.png" alt="Designer Sunglasses" />
+              <h3>Designer Sunglasses</h3>
+              <p class="desc">UV-protection with luxury style frame.</p>
+              <p class="price">$29.99</p>
+              <a href="#" class="btn-buy">Buy Now</a>
+            </div>
+
+            <!-- Product 7 -->
+            <div class="product-card">
+              <img src="assets/shop-7.png" alt="Smartphone Case" />
+              <h3>Smartphone Case</h3>
+              <p class="desc">Shockproof slim case for modern smartphones.</p>
+              <p class="price">$14.99</p>
+              <a href="#" class="btn-buy">Buy Now</a>
+            </div>
+
+            <!-- Product 8 -->
+            <div class="product-card">
+              <img src="assets/shop-8.png" alt="Fitness Tracker" />
+              <h3>Fitness Tracker</h3>
+              <p class="desc">Track steps, heart rate, and sleep patterns.</p>
+              <p class="price">$49.99</p>
+              <a href="#" class="btn-buy">Buy Now</a>
+            </div>
+
+            <!-- Product 9 -->
+            <div class="product-card">
+              <img src="assets/shop-9.png" alt="Casual T-Shirt" />
+              <h3>Casual T-Shirt</h3>
+              <p class="desc">
+                Soft cotton t-shirt available in multiple colors.
+              </p>
+              <p class="price">$19.99</p>
+              <a href="#" class="btn-buy">Buy Now</a>
+            </div>
+
+            <!-- Product 10 -->
+            <div class="product-card">
+              <img src="assets/shop-10.png" alt="Luxury Watch" />
+              <h3>Luxury Watch</h3>
+              <p class="desc">Elegant timepiece with leather strap.</p>
+              <p class="price">$129.99</p>
+              <a href="#" class="btn-buy">Buy Now</a>
+            </div>
+
+            <!-- Product 11 -->
+            <div class="product-card">
+              <img src="assets/shop-11.png" alt="Running Shoes" />
+              <h3>Running Shoes</h3>
+              <p class="desc">Lightweight and durable for everyday running.</p>
+              <p class="price">$59.99</p>
+              <a href="#" class="btn-buy">Buy Now</a>
+            </div>
+
+            <!-- Product 12 -->
+            <div class="product-card">
+              <img src="assets/shop-12.png" alt="Wireless Earbuds" />
+              <h3>Wireless Earbuds</h3>
+              <p class="desc">Compact design with long battery life.</p>
+              <p class="price">$39.99</p>
+              <a href="#" class="btn-buy">Buy Now</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- <<<< ⭐ Testimonials Section >>>> -->
+      <section class="testimonials" id="testimonials">
+        <div class="container">
+          <h2 class="section-title">What Our Customers Say</h2>
+          <div class="testimonials-grid">
+            <!-- Testimonial 1 -->
+            <div class="testimonial-card">
+              <img src="assets/testomonial-1.jpg" alt="Customer 1" />
+              <h3>Ayesha Khan</h3>
+              <p class="review">
+                “Amazing quality and super fast delivery. Will shop again!”
+              </p>
+              <p class="stars">⭐⭐⭐⭐⭐</p>
+            </div>
+
+            <!-- Testimonial 2 -->
+            <div class="testimonial-card">
+              <img src="assets/testomonial-2.jpg" alt="Customer 2" />
+              <h3>Ali Raza</h3>
+              <p class="review">
+                “Very satisfied with the customer service. Great experience
+                overall.”
+              </p>
+              <p class="stars">⭐⭐⭐⭐⭐</p>
+            </div>
+
+            <!-- Testimonial 3 -->
+            <div class="testimonial-card">
+              <img src="assets/testomonial-3.jpeg" alt="Customer 3" />
+              <h3>Sara Ahmed</h3>
+              <p class="review">
+                “Trendy products and affordable prices. Highly recommend!”
+              </p>
+              <p class="stars">⭐⭐⭐⭐⭐</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- <<<< ⭐ Contact Section >>>> -->
+      <section class="contact" id="contact">
+        <div class="container">
+          <h2>Get in Touch</h2>
+          <p class="contact-intro">
+            We’d love to hear from you! Reach us directly or send a quick
+            message below.
+          </p>
+
+          <div class="contact-grid">
+            <!-- Contact Info -->
+            <div class="contact-box contact-info">
+              <h3>Contact Information</h3>
+              <p><i class="fa-solid fa-envelope"></i> support@bjaurshop.com</p>
+              <p><i class="fa-solid fa-phone"></i> +92 300 1234567</p>
+              <p>
+                <i class="fa-solid fa-location-dot"></i> Bajaur, KPK, Pakistan
+              </p>
+            </div>
+
+            <!-- Contact Form -->
+            <form class="contact-box contact-form">
+              <input type="text" placeholder="Your Name" required />
+              <input type="email" placeholder="Your Email" required />
+              <textarea rows="5" placeholder="Your Message" required></textarea>
+              <button type="submit" class="btn-send">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================================
+         FOOTER
+    ================================= -->
+    <footer class="footer">
+      <div class="footer-container">
+        <!-- Brand Info -->
+        <div class="footer-brand">
+          <div class="logo margin">
+            <i class="fa-solid fa-cart-shopping"></i> Bajaur Mart
+          </div>
+          <p>Your trusted online store for quality products.</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-links">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#shop">Shop</a></li>
+            <li><a href="#categories">Categories</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Support Links -->
+        <div class="footer-links">
+          <h3>Support</h3>
+          <ul>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Shipping & Returns</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms & Conditions</a></li>
+          </ul>
+        </div>
+
+        <!-- Social Media -->
+        <div class="footer-social">
+          <h3>Follow Us</h3>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div class="footer-bottom">
+        <p>© 2025 Bjaur Shop. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <!-- ================================
+         SCROLL TO TOP BUTTON
+    ================================= -->
+    <a href="#home" id="scrollBtn" aria-label="Scroll to top">
+      <i class="fa-solid fa-arrow-up"></i>
+    </a>
+
+    <!-- ================================
+         JAVASCRIPT FILE
+    ================================= -->
+    <script src="script.js"></script>
+  </body>
+</html>

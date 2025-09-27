@@ -1,0 +1,46 @@
+/* Reusable Container */
+.container {
+  width: 100%; /* full width by default */
+  max-width: 1200px; /* limit width on big screens */
+  margin: 0 auto; /* center horizontally */
+  padding: 0 1rem; /* space on left/right for mobile */
+  box-sizing: border-box; /* keep padding inside */
+}
+
+/* For very large screens */
+@media (min-width: 1440px) {
+  .container {
+    max-width: 1320px;
+  }
+}
+
+.main-text {
+  color: #333333;
+}
+.description {
+  counter-reset: #555555;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.icon-size {
+  font-size: 30px;
+}
+
+.margin {
+  margin-bottom: 13px;
+}
+
+:root {
+  --color-primary: #6a0dad; /* Purple */
+  --color-primary-dark: #4b0082; /* Dark Violet */
+  --color-secondary: #f97316; /* Orange Accent */
+  --color-bg: #f8f4fc; /* Body background */
+  --color-text: #333333; /* Main text */
+  --color-text-secondary: #555555; /* Secondary text */
+  --color-card-bg: #ffffff; /* Card background */
+  --color-card-border: #e5e5e5; /* Card border */
+  --color-footer-bg: #4b0082; /* Footer background */
+}
